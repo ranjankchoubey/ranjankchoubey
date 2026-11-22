@@ -6,7 +6,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ranjankchoubey/)
 [![Email](https://img.shields.io/badge/Email-Say_Hi!-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ranjankumarchoubey999@gmail.com)
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=600&lines=Machine+Learning+Engineer+%7C+M.Tech+Data+Science%2C+ISI+Kolkata;Forecasting+%7C+XGBoost+%7C+Graph+Transformers;Spark+%7C+Airflow+%7C+GCP+pipelines+feeding+forecasting;Teaching+Prob%2FStats%2C+ML+%26+DSA" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=600&lines=Machine+Learning+Engineer+%7C+M.Tech+Data+Science%2C+ISI+Kolkata;Deployed+ML+models+%7C+XGBoost+%7C+Graph+Transformers;Spark+%7C+Airflow+%7C+GCP+data+pipelines;Building+LLM+%26+RAG+systems" alt="Typing SVG" />
 
 </div>
 
@@ -22,16 +22,14 @@ education:
   - M.Tech CS (Data Science) — ISI Kolkata (AIR 11, AIR 1 EWS)
   - B.Tech IT — BIT Sindri (CGPA 8.89, Rank 1)
 ml_work:
-  - ARIMA + XGBoost generation and sales forecasts for day-ahead trading, deployed (Tata Power, Haldia plant)
-  - XGBoost payment-default model with geographic features (Allstate)
+  - Day-ahead generation and power-sales forecasts (ARIMA, XGBoost), deployed to production (Tata Power)
+  - XGBoost payment-default prediction improved with geographic feature engineering (Allstate)
   - M.Tech dissertation: subgraph-partitioned Graph Transformer (ISI Kolkata)
 currently:
-  - Walmart International: Spark-Scala data products for Enterprise Planning and order substitutions; markdown-reporting discovery
-  - Notebook App — AI-powered note-taking (app.ranjankchoubey.com)
-  - Building: RAG-based GATE DA tutor — retrieval, LLM answers with citations, evaluation (MLflow, Docker, GCP)
+  - Walmart International: Spark-Scala data products for enterprise planning, order-substitution analytics and repeat-purchase recommendations
+  - Building: agentic RAG assistant over RBI & SEBI regulatory circulars, designed evaluation-first
 teaching:
-  - GATE DA (Probability, Statistics, ML); designed a 30-problem DSA interview course
-open_to: Machine Learning Engineer | ML Platform roles in Bengaluru
+  - GATE DA (Probability, Statistics, ML); DSA interview course for M.Tech students at RV University
 ```
 
 ---
@@ -83,7 +81,7 @@ open_to: Machine Learning Engineer | ML Platform roles in Bengaluru
 
 > **Consultant** @ [Deloitte](https://www.deloitte.com/) _(May 2025 – Present)_
 >
-> Client: **Walmart International** (since Jul 2025) — Spark-Scala data products on GCP for Enterprise Planning, order substitutions and markdown reporting
+> Client: **Walmart International** (since Jul 2025) — Spark-Scala and PySpark data products on GCP for enterprise planning, order-substitution analytics, repeat-purchase recommendations and markdown reporting
 
 > **Data Science Intern** @ [Allstate India](https://www.allstateindia.com/) _(May – Jul 2024)_
 
@@ -105,7 +103,7 @@ open_to: Machine Learning Engineer | ML Platform roles in Bengaluru
 
 <table>
 <tr>
-<td>📈 <b>Forecasting</b><br/>ARIMA + XGBoost at Tata Power</td>
+<td>🚀 <b>Production ML</b><br/>Forecasts deployed at Tata Power</td>
 <td>🎯 <b>XGBoost</b><br/>Payment-default model at Allstate</td>
 <td>🏗 <b>100+ Tables</b><br/>SAP & Kafka → GCP</td>
 <td>🎓 <b>AIR 11</b><br/>ISI Kolkata M.Tech</td>
@@ -126,8 +124,6 @@ open_to: Machine Learning Engineer | ML Platform roles in Bengaluru
 <div align="center">
 
 ### 🤝 Let's Connect
-
-_Open to Machine Learning Engineer and ML Platform roles in Bengaluru._
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ranjankchoubey.com-38BDF8?style=flat-square&logoColor=white)](https://ranjankchoubey.com)
 [![Notebook App](https://img.shields.io/badge/Notebook_App-app.ranjankchoubey.com-10B981?style=flat-square&logoColor=white)](https://app.ranjankchoubey.com)
