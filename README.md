@@ -6,7 +6,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ranjankchoubey/)
 [![Email](https://img.shields.io/badge/Email-Say_Hi!-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ranjankumarchoubey999@gmail.com)
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=600&lines=Machine+Learning+Engineer+%7C+M.Tech+Data+Science%2C+ISI+Kolkata;Deployed+ML+models+%7C+XGBoost+%7C+Graph+Transformers;Spark+%7C+Airflow+%7C+GCP+data+pipelines;Building+LLM+%26+RAG+systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=600&lines=Data+%26+Machine+Learning+Engineer+%7C+M.Tech+ISI+Kolkata;Spark+%7C+Apache+Hudi+%7C+Airflow+%7C+BigQuery+%7C+GCP;Production+ML+models+%7C+Forecasting+%7C+XGBoost;Building+large-scale+data+%26+ML+systems" alt="Typing SVG" />
 
 </div>
 
@@ -16,7 +16,7 @@
 
 ```yaml
 name: Ranjan Kumar Choubey
-role: Consultant @ Deloitte (Client: Walmart)
+role: Data & ML Engineer | Consultant @ Deloitte (Client: Walmart)
 location: Bengaluru, India
 education:
   - M.Tech CS (Data Science) — ISI Kolkata (AIR 11, AIR 1 EWS)
@@ -26,7 +26,7 @@ ml_work:
   - XGBoost payment-default prediction improved with geographic feature engineering (Allstate)
   - M.Tech dissertation: subgraph-partitioned Graph Transformer (ISI Kolkata)
 currently:
-  - Walmart International: Spark-Scala & PySpark data products on GCP — Enterprise Planning (Apache Hudi), order-substitution analytics, markdown reporting pilot, and 100+ table ingestion
+  - "Walmart International: Spark-Scala & PySpark data products on GCP — Enterprise Planning processing billions of records (Apache Hudi), order-substitution analytics, markdown reporting (discovery phase), 100+ table ingestion with reusable ingestion utility, and production incident recovery"
   - Building: agentic RAG assistant over RBI & SEBI regulatory circulars, designed evaluation-first
 teaching:
   - GATE DA (Probability, Statistics, ML); DSA interview course for M.Tech students at RV University
@@ -82,7 +82,7 @@ teaching:
 
 > **Consultant** @ [Deloitte](https://www.deloitte.com/) _(May 2025 – Present)_
 >
-> Client: **Walmart International** (since Jul 2025) — Spark-Scala and PySpark data products on GCP for enterprise planning (Apache Hudi), order-substitution analytics (116-col view), markdown reporting pilot, repeat-purchase recommendations, and 100+ table ingestion
+> Client: **Walmart International** (since Jul 2025) — Spark-Scala and PySpark data products on GCP: enterprise planning processing billions of records (Apache Hudi), order-substitution analytics (116-col view), markdown reporting (discovery phase), repeat-purchase recommendations, 100+ table ingestion with reusable utility, and production incident recovery
 
 > **Data Science Intern** @ [Allstate India](https://www.allstateindia.com/) _(May – Jul 2024)_
 
