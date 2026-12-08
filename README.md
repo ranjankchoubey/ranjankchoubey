@@ -26,7 +26,7 @@ ml_work:
   - XGBoost payment-default prediction improved with geographic feature engineering (Allstate)
   - M.Tech dissertation: subgraph-partitioned Graph Transformer (ISI Kolkata)
 currently:
-  - Walmart International: Spark-Scala data products for enterprise planning, order-substitution analytics and repeat-purchase recommendations
+  - Walmart International: Spark-Scala & PySpark data products on GCP — Enterprise Planning (Apache Hudi), order-substitution analytics, markdown reporting pilot, and 100+ table ingestion
   - Building: agentic RAG assistant over RBI & SEBI regulatory circulars, designed evaluation-first
 teaching:
   - GATE DA (Probability, Statistics, ML); DSA interview course for M.Tech students at RV University
@@ -57,6 +57,7 @@ teaching:
 
 <p>
   <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Hudi-000000?style=flat-square&logo=apache&logoColor=white" />
   <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white" />
   <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=google-cloud&logoColor=white" />
   <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white" />
@@ -81,7 +82,7 @@ teaching:
 
 > **Consultant** @ [Deloitte](https://www.deloitte.com/) _(May 2025 – Present)_
 >
-> Client: **Walmart International** (since Jul 2025) — Spark-Scala and PySpark data products on GCP for enterprise planning, order-substitution analytics, repeat-purchase recommendations and markdown reporting
+> Client: **Walmart International** (since Jul 2025) — Spark-Scala and PySpark data products on GCP for enterprise planning (Apache Hudi), order-substitution analytics (116-col view), markdown reporting pilot, repeat-purchase recommendations, and 100+ table ingestion
 
 > **Data Science Intern** @ [Allstate India](https://www.allstateindia.com/) _(May – Jul 2024)_
 
@@ -103,9 +104,9 @@ teaching:
 
 <table>
 <tr>
-<td>🚀 <b>Production ML</b><br/>Forecasts deployed at Tata Power</td>
+<td>🚀 <b>Production ML & Data</b><br/>Forecasts at Tata Power · Big Data at Walmart</td>
 <td>🎯 <b>XGBoost</b><br/>Payment-default model at Allstate</td>
-<td>🏗 <b>100+ Tables</b><br/>SAP & Kafka → GCP</td>
+<td>🏗 <b>100+ Tables & Hudi</b><br/>SAP & Kafka → GCP Data Lake</td>
 <td>🎓 <b>AIR 11</b><br/>ISI Kolkata M.Tech</td>
 </tr>
 </table>
