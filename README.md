@@ -56,6 +56,7 @@ teaching:
 
 <p>
   <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white" />
   <img src="https://img.shields.io/badge/Apache_Hudi-000000?style=flat-square&logo=apache&logoColor=white" />
   <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white" />
   <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=google-cloud&logoColor=white" />
@@ -75,7 +76,7 @@ teaching:
 
 > **Consultant** @ [Deloitte](https://www.deloitte.com/) _(May 2025 – Present)_
 >
-> Client: **Walmart International** (since Jul 2025) — Spark-Scala and PySpark data pipelines on GCP: enterprise planning feeds over billions of records (Apache Hudi, Airflow), order-substitution analytics over Kafka events (116-col BigQuery view), markdown reporting, 100+ table ingestion with a reusable utility, and production incident recovery
+> Client: **Walmart International** (since Jul 2025) — Spark-Scala and PySpark data pipelines on GCP: enterprise planning feeds over billions of records (Apache Hudi, Airflow), order-substitution analytics over Kafka events (BigQuery), markdown reporting, 100+ table ingestion with a reusable utility, and production incident recovery
 
 > **Data Science Intern** @ [Allstate India](https://www.allstateindia.com/) _(May – Jul 2024)_
 
