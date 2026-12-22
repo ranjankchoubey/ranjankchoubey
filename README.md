@@ -28,7 +28,7 @@ earlier:
   - Data science internship, payment-default model (Allstate)
   - M.Tech dissertation: subgraph-partitioned Graph Transformer (ISI Kolkata)
 teaching:
-  - GATE DA (Probability, Statistics, ML); DSA interview course for M.Tech students at RV University
+  - GATE DA (Linear Algebra, Probability & Statistics, ML, Python); one-to-one ML mentoring
 ```
 
 ---
